@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleDisplayName</key><string>Liquid Chat</string>
+<key>SUPABASE_URL</key><string>$(SUPABASE_URL)</string>
+<key>SUPABASE_ANON_KEY</key><string>$(SUPABASE_ANON_KEY)</string>
+<key>NSCameraUsageDescription</key><string>Liquid Chat uses the camera for video calls and photos.</string>
+<key>NSMicrophoneUsageDescription</key><string>Liquid Chat uses the microphone for voice calls and voice messages.</string>
+<key>NSPhotoLibraryUsageDescription</key><string>Liquid Chat lets you send photos from your library.</string>
+<key>UIBackgroundModes</key><array><string>remote-notification</string><string>voip</string></array>
+</dict></plist>
