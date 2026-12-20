@@ -1,0 +1,6 @@
+Config.xcconfig
+*.ipa
+build/
+DerivedData/
+LiquidChat.xcodeproj/
+.DS_Store
