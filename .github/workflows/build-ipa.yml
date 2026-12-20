@@ -33,3 +33,12 @@ jobs:
         with:
           name: LiquidChat-unsigned-ipa
           path: LiquidChat-unsigned.ipa
+      - name: Publish IPA as release asset
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="ipa-${{ github.run_number }}"
+          gh release create "$TAG" LiquidChat-unsigned.ipa --title "LiquidChat unsigned IPA $TAG" --notes "Unsigned IPA from workflow run ${{ github.run_number }}."
+    permissions:
+      contents: write
