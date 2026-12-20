@@ -1,0 +1,4 @@
+// Copy to Config.xcconfig (git-ignored) and fill your Supabase project values.
+// Only the anon (public) key belongs in the app. Never put the service_role key here.
+SUPABASE_URL = https:/$()/YOUR_PROJECT_REF.supabase.co
+SUPABASE_ANON_KEY = YOUR_SUPABASE_ANON_KEY
